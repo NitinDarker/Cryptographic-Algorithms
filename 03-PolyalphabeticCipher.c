@@ -37,6 +37,7 @@ int main() {
 
     printf("1. Encrypt\n2. Decrypt\nEnter choice: ");
     scanf("%d", &choice);
+    getchar();
 
     printf("Enter text: ");
     fgets(text, sizeof(text), stdin);
